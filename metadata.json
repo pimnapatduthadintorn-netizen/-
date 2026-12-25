@@ -1,0 +1,6 @@
+{
+  "name": "ระบบฉลากดิจิทัล (ต้นแบบ)",
+  "description": "ต้นแบบระบบฉลากดิจิทัลผลิตภัณฑ์สุขภาพ สำหรับประชาชน ผู้ประกอบการ เจ้าหน้าที่ และผู้ดูแลระบบ พร้อมสร้างและสแกน QR Code",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
